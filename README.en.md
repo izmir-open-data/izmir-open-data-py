@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://atacanymc.com.tr/izmir-open-data-py/">
+  <a href="https://izmir-open-data.github.io/izmir-open-data-py/">
     <img src="site/assets/banner.png" alt="The name izmir-open-data-py over a map of İzmir drawn from bus stops, metro and İZBAN rail lines" width="100%">
   </a>
 </p>
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://atacanymc.com.tr/izmir-open-data-py/">Documentation (Turkish)</a> |
+  <a href="https://izmir-open-data.github.io/izmir-open-data-py/">Documentation (Turkish)</a> |
   <a href="docs/ENDPOINTS.md">Endpoints</a> |
   <a href="CHANGELOG.md">Changelog</a> |
   <a href="README.md">Türkçe</a>

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://atacanymc.com.tr/izmir-open-data-py/">
+  <a href="https://izmir-open-data.github.io/izmir-open-data-py/">
     <img src="site/assets/banner.png" alt="ESHOT durakları, metro ve İZBAN hatlarından çizilmiş İzmir haritası üzerinde izmir-open-data-py adı" width="100%">
   </a>
 </p>
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://atacanymc.com.tr/izmir-open-data-py/">Dokümantasyon</a> |
+  <a href="https://izmir-open-data.github.io/izmir-open-data-py/">Dokümantasyon</a> |
   <a href="docs/ENDPOINTS.md">Uç noktalar</a> |
   <a href="CHANGELOG.md">Değişiklikler</a> |
   <a href="README.en.md">English</a>
