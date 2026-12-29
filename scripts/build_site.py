@@ -33,7 +33,7 @@ SITE = ROOT / "site"
 TEMPLATE = Template(
     (ROOT / "scripts" / "site_template.html").read_text(encoding="utf-8")
 )
-BASE_URL = "https://atacanymc.com.tr/izmir-open-data-py/"
+BASE_URL = "https://izmir-open-data.github.io/izmir-open-data-py/"
 REPO_URL = "https://github.com/AtaCanYmc/izmir-open-data-py/blob/main/"
 
 

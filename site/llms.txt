@@ -26,13 +26,13 @@ asyncio.run(main())
 
 ## Belgeler
 
-- [Python istemcisi](https://atacanymc.com.tr/izmir-open-data-py/CLIENT.html): kullanım, önbellek, yeniden deneme, CKAN sorguları, dışa aktarma, hatalar
-- [Terminal aracı](https://atacanymc.com.tr/izmir-open-data-py/CLI.html): `izmir-data` komutları ve seçenekleri
-- [MCP sunucusu](https://atacanymc.com.tr/izmir-open-data-py/MCP.html): kurulum, araçlar ve sınırlar
-- [Uç nokta kataloğu](https://atacanymc.com.tr/izmir-open-data-py/ENDPOINTS.html): bütün modüller ve metotlar
-- [Engineering concepts](https://atacanymc.com.tr/izmir-open-data-py/concepts/index.html): architecture, network security (SSRF, DNS rebinding, redirects, auth isolation), input/output safety, resilience & streaming, schemas & validation, geospatial & columnar storage, MCP architecture, and contract/offline testing
+- [Python istemcisi](https://izmir-open-data.github.io/izmir-open-data-py/CLIENT.html): kullanım, önbellek, yeniden deneme, CKAN sorguları, dışa aktarma, hatalar
+- [Terminal aracı](https://izmir-open-data.github.io/izmir-open-data-py/CLI.html): `izmir-data` komutları ve seçenekleri
+- [MCP sunucusu](https://izmir-open-data.github.io/izmir-open-data-py/MCP.html): kurulum, araçlar ve sınırlar
+- [Uç nokta kataloğu](https://izmir-open-data.github.io/izmir-open-data-py/ENDPOINTS.html): bütün modüller ve metotlar
+- [Engineering concepts](https://izmir-open-data.github.io/izmir-open-data-py/concepts/index.html): architecture, network security (SSRF, DNS rebinding, redirects, auth isolation), input/output safety, resilience & streaming, schemas & validation, geospatial & columnar storage, MCP architecture, and contract/offline testing
 
 ## Optional
 
-- [Servis şartnameleri](https://atacanymc.com.tr/izmir-open-data-py/specs/index.html): belediyenin web servis belgelerinin dökümü
+- [Servis şartnameleri](https://izmir-open-data.github.io/izmir-open-data-py/specs/index.html): belediyenin web servis belgelerinin dökümü
 - [Kaynak kod](https://github.com/AtaCanYmc/izmir-open-data-py)
