@@ -2,6 +2,14 @@
 
 Bu projedeki tüm önemli değişiklikler bu belgede kayıt altına alınır. Format [Keep a Changelog](https://keepachangelog.com/tr/1.0.0/) standardına uygundur.
 
+## [0.5.1](https://github.com/izmir-open-data/izmir-open-data-py/compare/v0.5.0...v0.5.1) (2026-12-29)
+
+
+### Documentation
+
+* point website links at the organization domain ([#36](https://github.com/izmir-open-data/izmir-open-data-py/issues/36)) ([022f853](https://github.com/izmir-open-data/izmir-open-data-py/commit/022f8539f6363b18a00d09848d3711c086930b34))
+* **readme:** add VHS recordings of izmir-data CLI examples ([#33](https://github.com/izmir-open-data/izmir-open-data-py/issues/33)) ([f521912](https://github.com/izmir-open-data/izmir-open-data-py/commit/f521912fbc778e3d86dd7489b03eb0d0e481c039))
+
 ## [0.5.0](https://github.com/AtaCanYmc/izmir-open-data-py/compare/v0.4.1...v0.5.0) (2026-12-21)
 
 
